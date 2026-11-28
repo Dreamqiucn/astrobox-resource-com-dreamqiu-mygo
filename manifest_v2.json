@@ -1,0 +1,93 @@
+{
+  "item": {
+    "id": "com.Dreamqiu.mygo",
+    "restype": "quick_app",
+    "name": "上班模拟器",
+    "description": "《上班模拟器》是一款无厘头搞笑游戏，玩家将化身一名上班族，开启 “去上班 — 上班中 — 去下班” 的循环日常，通过体验各个环节的趣味玩法赚取游戏货币 Money，解锁心仪载具。​\n核心玩法分为三大板块​\n去上班：控制载具移动赶路，途中会遭遇火箭发射、火山爆发、警车拦路等 9 种异常情况，遇到特殊情况需掉头折返。每走对一次获得 50Money，走错一次扣除 20Money。\n上班中：包含多种工作玩法：\n（1）写文稿：输入汉字拼音写文稿，每次赚 5Money；\n（2）打螺丝：红线对齐黄线时点击屏幕打螺丝，每次赚 20Money；\n（3）和老板谈话回答无厘头问题，选项会影响 Money 增减。\n（4）摸鱼：等鱼5-8秒上钩后 2 秒内点击 10 次屏幕摸鱼，可钓得 6 种鱼类，稀有金龙鱼中奖概率0.01，奖励高达 1000Money；\n（5）拧扳手：旋拧扳手每转一圈赚 10Money；\n（6）敲木鱼：点击木鱼敲木鱼每次赚 1Money；\n（7）刮彩票：消耗50money刮彩票，根据不同刮出来的字获得不同奖励\n3. 去下班玩法与上班相似，操控载具往家的方向移动，回家的路程无限延伸，每远离公司 1KM，就能获得老婆发放的 50Money。\n玩家可在载具中心使用积攒的 Money 购买载具，比如跑车，公交车，垃圾车甚至武装直升机，助力自己的上下班通勤之旅。\n此小游戏付费，售价3.99！！！\nQQ群4：1134857372",
+    "preview": [
+      "media/9p-2026-01-01-02-20-27.webp",
+      "media/9p-2026-01-01-02-23-44.webp",
+      "media/5-2026-11-28-19-59-04.png",
+      "media/5-2026-11-28-19-58-59.png",
+      "media/5-2026-11-28-19-58-51.png",
+      "media/5-2026-11-28-19-58-43.png",
+      "media/5-2026-11-28-19-58-35.png",
+      "media/5-2026-11-28-19-58-25.png",
+      "media/5-2026-11-28-19-58-18.png",
+      "media/5-2026-11-28-19-58-09.png"
+    ],
+    "icon": "media/logo.png",
+    "cover": "media/上班模拟器.png",
+    "author": [
+      {
+        "name": "Dreamqiu",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "教程",
+      "url": "https://www.bilibili.com/opus/1052333185858273287",
+      "icon": "book-open"
+    },
+    {
+      "title": "腾讯频道",
+      "url": "https://pd.qq.com/s/6r4dbjuk2",
+      "icon": "wechat-logo"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.Dreamqiu.mygo.release.1.2.0.rpk",
+      "versionCode": 120
+    },
+    "xmrw5xring": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.Dreamqiu.mygo.release.1.2.0.rpk",
+      "versionCode": 120
+    },
+    "xmrw6": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.Dreamqiu.mygo.release.1.2.0.rpk",
+      "versionCode": 120
+    },
+    "xmb10": {
+      "version": "1.0.2",
+      "file_name": "downloads/com.Dreamqiu.mygo.release.1.0.2.rpk",
+      "versionCode": 102
+    },
+    "xmb10nfc": {
+      "version": "1.0.2",
+      "file_name": "downloads/com.Dreamqiu.mygo.release.1.0.2.rpk",
+      "versionCode": 102
+    },
+    "xmb10p": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.Dreamqiu.mygo.release.1.2.0-xmb10p.rpk",
+      "versionCode": 120
+    },
+    "xmb11": {
+      "version": "1.0.2",
+      "file_name": "downloads/com.Dreamqiu.mygo.release.1.0.2.rpk",
+      "versionCode": 102
+    },
+    "xmb11nfc": {
+      "version": "1.0.2",
+      "file_name": "downloads/com.Dreamqiu.mygo.release.1.0.2.rpk",
+      "versionCode": 102
+    },
+    "xmb9": {
+      "version": "1.0.2",
+      "file_name": "downloads/com.Dreamqiu.mygo.release.1.0.2.rpk",
+      "versionCode": 102
+    },
+    "xmb9p": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.Dreamqiu.mygo.release.1.2.0-xmb10p.rpk",
+      "versionCode": 120
+    }
+  },
+  "ext": {}
+}
